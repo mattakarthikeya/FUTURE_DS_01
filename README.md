@@ -22,4 +22,4 @@ Power B I
 ## Key Insights
 - Technology category generates the highest sales.
 - West region contributes the most revenue.
-- Canon imageCLASS is one of the top-selling products.
+- Canon imageCLASS is one of the top-selling products
