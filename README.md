@@ -8,7 +8,7 @@ This project analyzes business sales data to identify:
 - Regional performance
 
 ## Tools Used
-Power BI
+Power B I
 
 ## Dashboard Features
 - Total Sales KPI
